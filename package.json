@@ -1,0 +1,18 @@
+{
+    "name": "com.uzairajmal.playerprefs-editor",
+    "version": "0.0.1",
+    "displayName": "Player Prefs Editor",
+    "description": "An editor-only Unity tool for viewing, filtering, editing, importing, exporting, and managing PlayerPrefs.",
+    "unity": "2022.3",
+    "author": {
+        "name": "Uzair Ajmal",
+        "url": "https://github.com/UzairAjmal06"
+    },
+    "keywords": [
+        "unity",
+        "editor",
+        "playerprefs",
+        "tools",
+        "debugging"
+    ]
+}
